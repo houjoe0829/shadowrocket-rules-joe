@@ -81,12 +81,10 @@ Shadowrocket 使用方法可以查看： https://houjoe.me/posts/shadowrocket-gu
 
 | 策略组 | 默认节点 | 说明 |
 |--------|----------|------|
-| AI 服务 | 美国节点 | OpenAI、Claude、Gemini 等 AI 工具 |
-| Typeless | 新加坡节点 | Typeless 写作工具，独立分组 |
+| AI 服务 | 美国节点（固定） | OpenAI、Claude、Gemini、Google 全家桶与 YouTube，统一走手选美国节点 |
 | 海外流媒体 | 自选 | Netflix、Disney+、HBO 等 |
-| YouTube | 香港节点 | YouTube 及视频 CDN |
 | TikTok | 自选 | TikTok 海外版 |
-| Spotify | 直连 | Spotify 音乐 |
+| Spotify | 自选（默认代理） | Spotify 音乐 |
 | Telegram | 自选 | Telegram 即时通讯 |
 | 海外社交媒体 | 美国节点 | Twitter/X、Reddit、Facebook、Instagram 等 |
 | 游戏平台 | 香港节点 | Steam、Epic、PlayStation、Xbox 等商店 |
@@ -94,7 +92,7 @@ Shadowrocket 使用方法可以查看： https://houjoe.me/posts/shadowrocket-gu
 
 ## 🛡️ 节点过滤
 
-地区分组（香港 / 台湾 / 日本 / 新加坡 / 韩国 / 美国）均已配置以下过滤规则：
+地区分组（香港 / 台湾 / 日本 / 新加坡 / 韩国为自动测速，美国为手动选择以防 Google 与 AI 账号风控）均已配置以下过滤规则：
 
 - **自动排除假节点**：过滤机场塞在订阅里的信息条目。排除词采用词根形式（套餐、流量、订阅、网址、到期、过期、重置、expire、官网、官方），可覆盖「套餐到期日期」「订阅获取时间」「当前网址」「剩余流量」等各种写法。注意该过滤只作用于地区分组，这些条目在服务器总列表中仍会显示
 - **繁简体双覆盖**：支持繁体与简体节点名称（如臺灣 / 台湾、東京 / 东京、獅城 / 狮城等），避免漏匹配
